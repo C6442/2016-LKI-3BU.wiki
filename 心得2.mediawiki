@@ -18,7 +18,8 @@
 如：fileNumber与fileIndex这样含义相近；clientRecs与clientReps只有一个单词不同，易弄错；
 
 *避免在某些名字后面加数字做区分的名字，避免使用易拼写错误的单词做名字。
-如使用文件时避免使用file1或file2来对不同文件进行命名；如calendar，concieve等易拼写错误的单词也应避免使用。
+如：使用文件名时避免使用file1或file2来对不同文件进行命名；如calendar，concieve等易拼写错误的单词也应避免使用。
+
 *尽量使用与变量等含义相关的名字，增加可读性，避免使用过于随意的名字。
 若为地址则用address，邮箱地址可加前缀以emailAddress命名。避免使用如file1与file2随意的名字，之后理解难度大。
 
